@@ -17,7 +17,7 @@ You must be able to change some sub's names in your original code so it'll work 
 <span>             |<span>
 ---                |---
 **Submitted On**   |2002-10-27 08:11:06
-**By**             |[Fellippe Heitor](https://github.com/Planet-Source-Code/PSCIndex/blob/master/ByAuthor/fellippe-heitor.md)
+**By**             |[Fellippe Heitor](https://github.com/Planet-Source-Code/PSCIndex/blob/master/ByAuthor/fellippe-heitor.md) ([@FellippeHeitor](https://github.com/FellippeHeitor))
 **Level**          |Intermediate
 **User Rating**    |4.8 (19 globes from 4 users)
 **Compatibility**  |VB 6\.0

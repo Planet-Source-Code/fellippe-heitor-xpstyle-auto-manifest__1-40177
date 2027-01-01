@@ -21,7 +21,6 @@ Option Explicit
 '(além das que eu já usei aqui!). Aproveite!!! ;-)
 '
 'Fellippe Heitor - Brasil
-'fellippe.heitor@globo.com
 '"Mude este código como quiser e achar útil mas me
 'me deixe saber (mande-o para mim) para que eu possa
 'ver o que foi melhorado."
@@ -46,7 +45,6 @@ Option Explicit
 'calls (other than the ones I used here!). Enjoy!!! ;-)
 '
 'Fellippe Heitor - Brazil
-'fellippe.heitor@globo.com
 '"Change this code anyway you find useful but please
 'let me know (send it to me) so I can see what is
 'improved."
